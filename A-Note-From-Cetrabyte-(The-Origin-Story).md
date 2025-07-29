@@ -26,6 +26,14 @@ You can't stop the liars from lying. You can't silence the manipulators. But you
 
 That's what this project is. It's not about creating a new source of truth. It's about giving you the armour and the weapons to find the truth for yourself. It's about teaching the real-world, practical skills that allow you to deconstruct the systems designed to control you, whether that's a manipulative news article or a confusing tenancy agreement.
 
-This is my rebellion. Not to build a better cage, but to give everyone the tools to break out of their own.
+### A Note on Tools (and AI)
+I'm not a programmer. I have ADHD, which means my brain is a chaotic mix of brilliant ideas and crippling executive dysfunction. To build this project, I am using every tool at my disposal, and that includes AI.
+
+Let's be clear: the AI is not the author of this project. I am. The vision, the strategy, the prompts, the edits, and the soul of this work are all human. The AI is my power tool. It's my tireless compiler, my structural editor, and the prosthetic that allows me to translate my ideas into functional code.
+
+This project is a testament to the idea of using tools to empower the individual. That's exactly what I'm doing to build it.
+
+
+This project is my rebellion. Not to build a better cage, but to give everyone the tools to break out of their own.
 
 **Welcome to deschool.me.**
